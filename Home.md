@@ -1,1 +1,2 @@
-Welcome to the career-book wiki!
+# E-Card
+Welcome to the E-Card. We are 4 enthusiastic individuals are going to help different service provider share their credential and market themselves to potential customers. Tag along with us in this wonderful journey. More information will follow shortly.
