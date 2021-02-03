@@ -1,4 +1,4 @@
 * Home
 * Contact
 * About
-* Message log
+* [Message Log](https://github.com/AbirAahammed/E-card/wiki/Message-Log)
