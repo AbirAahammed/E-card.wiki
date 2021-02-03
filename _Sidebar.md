@@ -2,5 +2,5 @@
 * Message Log
   * [General](https://github.com/AbirAahammed/E-card/wiki/General)
   * [Meeting Schedule](https://github.com/AbirAahammed/E-card/wiki/Meeting-Schedule)
-* Contact
+* [Contact](https://github.com/AbirAahammed/E-card/wiki/Contact)
 * About
