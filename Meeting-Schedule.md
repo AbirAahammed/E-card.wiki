@@ -1,8 +1,10 @@
 # Log for Meeting Schedule:
 
 ==============================================================
+
 Guild: COMP 4350
 Channel: Text Channels / meeting-schedule
+
 ==============================================================
 
 [19-Jan-21 02:07 PM] Rrestoring Faith#8205
