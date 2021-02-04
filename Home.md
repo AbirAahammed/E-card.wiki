@@ -1,3 +1,8 @@
+<!-- Image obtained from pixabay, Creative Commons -->
+<p align="center">
+<img src="https://cdn.pixabay.com/photo/2018/04/30/08/10/business-3362086_960_720.jpg" alt="drawing" width="400"/>
+</p>
+
 # E-card
 E-Card is a mobile application designed to share career profiles without the need for business cards. Customers can view digital profiles created by contractors or employees with E-Card. Our goal is to help service providers share their credentials by marketing themselves to potential customers. 
 
