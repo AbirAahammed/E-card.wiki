@@ -1,2 +1,15 @@
-# E-Card
-Welcome to the E-Card. We are 4 enthusiastic individuals are going to help different service provider share their credential and market themselves to potential customers. Tag along with us in this wonderful journey. More information will follow shortly.
+# E-card
+E-Card is a mobile application designed to share career profiles without the need for business cards. Customers can view digital profiles created by contractors or employees with E-Card. Our goal is to help service providers share their credentials by marketing themselves to potential customers. 
+
+## Our Team
+Name|UMnet ID| Github Username
+-|-|-
+Tianlei Wang |wangt316@myumanitoba.ca | hocky0414
+Connor Hryhoruk | hryhoru3@myumanitoba.ca	| h-connor
+Abir Sakib | sakiba@myumanitoba.ca	| AbirAahammed
+Connor Gehman | gehmanc@myumanitoba.ca   |	ConnorGehman				
+Chenbo Ma | mac3456@myumanitoba.ca | CBM6
+
+## Overview
+
+Includes an overview of our discussions, meetings, contacts, and technical design.
