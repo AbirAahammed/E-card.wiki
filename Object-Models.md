@@ -1,2 +1,3 @@
 ### User Object Model
-![Temporary link](https://github.com/AbirAahammed/E-card/)
+![Card Object Diagram](https://imgur.com/a/x2YdPyc)
+![Profile Object Diagram](https://imgur.com/a/KmOqCdu)
