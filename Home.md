@@ -14,3 +14,7 @@ Connor Hryhoruk | hryhoru3@myumanitoba.ca	| h-connor
 Abir Sakib | sakiba@myumanitoba.ca	| AbirAahammed
 Connor Gehman | gehmanc@myumanitoba.ca   |	ConnorGehman				
 Chenbo Ma | mac3456@myumanitoba.ca | CBM6
+
+## Current Product State
+
+Please view our SignUp/Login demo [here](https://www.youtube.com/watch?v=KzYLWNqLeZw&feature=youtu.be).
