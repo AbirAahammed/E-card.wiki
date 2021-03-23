@@ -7,5 +7,5 @@
 * [Development Process](https://github.com/AbirAahammed/E-card/wiki/Our-Development-Process)
 * Implementation
   * [Logic Layer](https://github.com/AbirAahammed/E-card/wiki/How-to-use-the-logic-layer%3F)
-  * [QR Generator]
+  * [QR Generator](#qr-gen)
 * [About](https://github.com/AbirAahammed/E-card)
