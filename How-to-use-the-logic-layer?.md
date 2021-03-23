@@ -98,7 +98,7 @@ With the current profile once you create a ShareLogic instance using getInstance
 ```java
 ShareLogic.getInstance(profile).createConnection(uid)
 ```
-#### Get al connections
+#### Get all connections
 
 > Being an sync method it is similar to get profile
 When you have the profile of the currently active user, the profile object should have an array list with profiles. Those are the connections. Those profile objets in the list will have only UID filled initialized from profile mapping. But other fields are obtained via this call.
