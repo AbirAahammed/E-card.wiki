@@ -1,5 +1,5 @@
 ### Data Layer Objects
-![](https://imgur.com/VJjDkRk)
+![](https://i.imgur.com/VJjDkRk.png)
 
 
 ### Card Object
